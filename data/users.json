@@ -1,0 +1,23 @@
+[
+    {
+        "id": "USR-1001",
+        "name": "Aarav Sharma",
+        "email": "aarav@exportco.com",
+        "role": "Admin",
+        "status": "Active"
+    },
+    {
+        "id": "USR-1002",
+        "name": "Meera Nair",
+        "email": "meera@globalbuyers.in",
+        "role": "Sales",
+        "status": "Active"
+    },
+    {
+        "id": "USR-1004",
+        "name": "Sara Ali",
+        "email": "sara@premiumimports.ca",
+        "role": "Buyer",
+        "status": "Active"
+    }
+]

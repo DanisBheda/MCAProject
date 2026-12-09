@@ -1,0 +1,202 @@
+[
+    {
+        "id": "organic-brown-rice",
+        "price_unit": "kg",
+        "name": "Organic Brown Rice",
+        "category": "Rice",
+        "type": "Organic",
+        "origin": "Tamil Nadu, India",
+        "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80",
+        "gallery": [
+            "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1200&q=80"
+        ],
+        "badge": "Organic",
+        "description": "Naturally grown rice with minimal processing that appeals to wellness-focused markets and premium organic retail buyers.",
+        "details": {
+            "Moisture": "12.5% max",
+            "Grade": "Organic certified",
+            "Packaging": "10kg / 20kg",
+            "Certification": "USDA \u2022 EU Organic"
+        },
+        "highlights": [
+            "Chemical-free sourcing",
+            "Whole grain nutrition",
+            "Premium health positioning",
+            "Seasonal export availability"
+        ],
+        "reviews": [
+            {
+                "author": "Nadia H.",
+                "rating": 5,
+                "text": "Perfect for organic retail lines and healthier product portfolios."
+            },
+            {
+                "author": "Omar S.",
+                "rating": 5,
+                "text": "Excellent quality and presentations for our premium health market."
+            }
+        ]
+    },
+    {
+        "id": "extra-long-cotton",
+        "price_unit": "kg",
+        "name": "Extra Long Staple Cotton",
+        "category": "Cotton",
+        "type": "Fiber",
+        "origin": "Maharashtra, India",
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=80",
+        "gallery": [
+            "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1200&q=80"
+        ],
+        "badge": "Textile Raw Material",
+        "description": "Premium cotton fiber with enhanced strength and softness for yarn manufacturers, textile mills, and premium fabric lines.",
+        "details": {
+            "Fiber Length": "34-36 mm",
+            "Grade": "Spinning grade",
+            "Packaging": "Bale / compressed packs",
+            "Certification": "SGS \u2022 ISO 9001"
+        },
+        "highlights": [
+            "High tensile strength",
+            "Smooth yarn performance",
+            "Reliable mill supply",
+            "Consistent color quality"
+        ],
+        "reviews": [
+            {
+                "author": "Harper J.",
+                "rating": 5,
+                "text": "Strong spinning performance and cleaner yarn output for our production lines."
+            },
+            {
+                "author": "Yusuf A.",
+                "rating": 4,
+                "text": "Very good raw material consistency from a dependable supplier."
+            }
+        ]
+    },
+    {
+        "id": "organic-cotton-yarn",
+        "price_unit": "kg",
+        "name": "Organic Cotton Yarn",
+        "category": "Cotton",
+        "type": "Yarn",
+        "origin": "Gujarat, India",
+        "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "gallery": [
+            "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=80"
+        ],
+        "badge": "Sustainable",
+        "description": "Soft, eco-conscious cotton yarn for premium apparel, towel lines, and home textile producers looking for cleaner sourcing.",
+        "details": {
+            "Count": "20s to 40s",
+            "Grade": "Premium weaving grade",
+            "Packaging": "Cone / hank",
+            "Certification": "OEKO-TEX \u2022 GOTS"
+        },
+        "highlights": [
+            "Organic sourcing",
+            "Smooth finish",
+            "Premium textile appeal",
+            "Eco-friendly positioning"
+        ],
+        "reviews": [
+            {
+                "author": "Priya N.",
+                "rating": 5,
+                "text": "Excellent finish and excellent sourcing support for eco-conscious retail brands."
+            },
+            {
+                "author": "Daniel M.",
+                "rating": 5,
+                "text": "One of the most reliable organic yarns we have sourced in recent months."
+            }
+        ]
+    },
+    {
+        "id": "bio-npk-fertilizer",
+        "price_unit": "kg",
+        "name": "Bio NPK Granules",
+        "category": "Organic Fertilizers",
+        "type": "Soil Nutrition",
+        "origin": "Madhya Pradesh, India",
+        "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1200&q=80",
+        "gallery": [
+            "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=1200&q=80"
+        ],
+        "badge": "Agri Input",
+        "description": "Balanced organic granules designed to support soil health, crop vigor, and stronger yield outcomes in modern agronomy programs.",
+        "details": {
+            "NPK Ratio": "10:26:26",
+            "Grade": "Agri input grade",
+            "Packaging": "25kg bags",
+            "Certification": "ISO 9001 \u2022 Organic compliance"
+        },
+        "highlights": [
+            "Improves soil resilience",
+            "Balanced nutrient release",
+            "High crop response",
+            "Suitable for broad acre use"
+        ],
+        "reviews": [
+            {
+                "author": "Ravi V.",
+                "rating": 5,
+                "text": "Very consistent nutrient performance and strong field response in our trials."
+            },
+            {
+                "author": "Laura D.",
+                "rating": 4,
+                "text": "Great support for sustainable cultivation programs and soil health planning."
+            }
+        ]
+    },
+    {
+        "id": "seaweed-liquid-fertilizer",
+        "price_unit": "litre",
+        "name": "Seaweed Liquid Fertilizer",
+        "category": "Organic Fertilizers",
+        "type": "Liquid Nutrient",
+        "origin": "Coastal Gujarat, India",
+        "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=80",
+        "gallery": [
+            "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1464226184884-fa52f9c3c1b1?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=1200&q=80"
+        ],
+        "badge": "Plant Growth",
+        "description": "Natural marine-based nutrient solution that strengthens root development, stress tolerance, and crop resilience in organic farming systems.",
+        "details": {
+            "Form": "Liquid concentrate",
+            "Grade": "Farm input",
+            "Packaging": "5L / 20L",
+            "Certification": "Organic nutrient standard"
+        },
+        "highlights": [
+            "Improves root vitality",
+            "Organic plant stimulant",
+            "Supports stress tolerance",
+            "Easy foliar application"
+        ],
+        "reviews": [
+            {
+                "author": "Nina C.",
+                "rating": 5,
+                "text": "Strong field results and good value for premium organic growers."
+            },
+            {
+                "author": "Ethan B.",
+                "rating": 5,
+                "text": "Excellent for crop health support and quality-led cultivation programs."
+            }
+        ]
+    }
+]
